@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine? 💕</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Kalam:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="stars-container">
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+    </div>
+
+    <div class="envelope-wrapper" id="envelopeWrapper">
+        <div class="envelope">
+            <div class="envelope-flap"></div>
+            <div class="envelope-body">
+                <div class="heart-seal">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+        <div class="open-hint">Click to open! ✨</div>
+    </div>
+
+    <div class="card-container" id="cardContainer">
+        <div class="card hand-drawn">
+            <div class="card-inner">
+                <div class="doodles">
+                    <div class="doodle heart-doodle"></div>
+                    <div class="doodle heart-doodle"></div>
+                    <div class="doodle heart-doodle"></div>
+                    <div class="doodle star-doodle"></div>
+                    <div class="doodle star-doodle"></div>
+                    <div class="doodle arrow-doodle"></div>
+                </div>
+                
+                <div class="card-content">
+                    <h1 class="question">
+                        Will you be my
+                        <span class="valentine-text">Valentine</span>?
+                    </h1>
+                    
+                    <div class="hearts-decoration">
+                        <span class="floating-heart">💕</span>
+                        <span class="floating-heart">💖</span>
+                        <span class="floating-heart">💗</span>
+                    </div>
+                    
+                    <div class="buttons-container">
+                        <button class="btn btn-yes hand-drawn" data-answer="yes">
+                            <span class="btn-text">Yes</span>
+                            <span class="btn-decoration">♥</span>
+                        </button>
+                        <button class="btn btn-hell-yes hand-drawn" data-answer="hell-yes">
+                            <span class="btn-text">Fuck Yes</span>
+                            <span class="btn-decoration">♥♥♥</span>
+                        </button>
+                    </div>
+                    
+                    <div class="message-footer">
+                        <p class="whisper">p.s. there's no wrong answer 😊</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
